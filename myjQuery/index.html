@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Javascript</title>
+
+    <style>
+        body { font-family: sans-serif; padding: 1rem; }
+        section { border: 1px solid #ccc; border-radius: 8px; padding: 1rem; margin-bottom: 1.5rem; }
+        h2 { margin-top: 0; }
+
+        #hoverText { padding: 1rem; background: lightblue; }
+
+        #fade1, #fade2, #fade3 {
+            width: 80px;
+            height: 80px;
+            background: red;
+            margin-top: 10px;
+            display: none;
+        }
+
+        #animBox {
+            position: relative;
+            width: 80px;
+            height: 80px;
+            background: red;
+            margin-top: 10px;
+        }
+
+        .highlight { background: yellow; font-weight: bold; }
+
+        #slidePanel { padding: 1rem; background: #eee; margin-top: 10px; }
+    </style>
+</head>
+
+<body>
+
+    <section>
+        <h2>1. Events และ .css()</h2>
+        <p id="hoverText">เอาเมาส์ชี้ ออก หรือคลิกที่ข้อความนี้</p>
+    </section>
+
+    <section>
+        <h2>2. show / hide / toggle</h2>
+        <button id="btnShow">SHOW</button>
+        <button id="btnHide">HIDE</button>
+        <button id="btnToggle">TOGGLE</button>
+        <p id="showHideText">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptates tenetur enim aperiam incidunt reprehenderit quas sed impedit!</p>
+    </section>
+
+    <section>
+        <h2>3. Fade</h2>
+        <button id="btnFadeIn">fadeIn</button>
+        <button id="btnFadeOut">fadeOut</button>
+        <button id="btnFadeToggle">fadeToggle</button>
+        <button id="btnFadeTo">fadeTo</button>
+        <div id="fade1"></div>
+        <div id="fade2"></div>
+        <div id="fade3"></div>
+    </section>
+
+    <section>
+        <h2>4. animate และ queue</h2>
+        <button id="btnAnimate">Click to animate</button>
+        <button id="btnQueue">animate ต่อคิว</button>
+        <button id="btnStop">stop</button>
+        <button id="btnReset">reset</button>
+        <div id="animBox"></div>
+    </section>
+
+    <section>
+        <h2>5. slide</h2>
+        <button id="btnSlideUp">slideUp</button>
+        <button id="btnSlideDown">slideDown</button>
+        <button id="btnSlideToggle">slideToggle</button>
+        <div id="slidePanel">แผงที่เลื่อนขึ้นลงได้</div>
+    </section>
+
+    <section>
+        <h2>6. อ่าน/เปลี่ยนเนื้อหา และจัดการ element</h2>
+        <p id="target">ข้อความเดิม</p>
+        <input type="text" id="inputBox" placeholder="พิมพ์อะไรสักอย่าง">
+        <br><br>
+        <button id="btnAddClass">addClass</button>
+        <button id="btnToggleClass">toggleClass</button>
+        <button id="btnText">เปลี่ยน .text()</button>
+        <button id="btnHtml">เปลี่ยน .html()</button>
+        <button id="btnVal">อ่านค่า .val()</button>
+        <button id="btnAppend">append</button>
+        <button id="btnRemove">remove ตัวสุดท้าย</button>
+        <ul id="list">
+            <li>รายการ 1</li>
+            <li>รายการ 2</li>
+        </ul>
+        <p id="output"></p>
+    </section>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
